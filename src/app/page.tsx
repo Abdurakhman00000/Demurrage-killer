@@ -255,7 +255,10 @@ export default function DashboardPage() {
               />
               <Tooltip
                 cursor={{ stroke: "#22d3ee", strokeWidth: 1 }}
-                formatter={(value: number) => [formatCurrency(value), "Loss"]}
+                formatter={(value: number | undefined) => [
+                  formatCurrency(value ?? 0),
+                  "Loss",
+                ]}
                 contentStyle={{
                   backgroundColor: "#020617",
                   borderRadius: 12,
